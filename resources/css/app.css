@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../views';
+
+/*
+ | Tailwind CSS v4 theme — this project has no `tailwind.config.js` (v4 is
+ | configured in CSS). Custom design tokens declared here are exposed as
+ | utilities, e.g. `--color-royal-blue` => `bg-royal-blue`, `text-royal-blue`.
+ |
+ | The "Cairo" Arabic web font is injected by the Bunny Fonts Vite plugin
+ | (see vite.config.js) and set as the default sans family below.
+ */
+@theme {
+    --font-sans: 'Cairo', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+
+    --color-royal-blue: #14213d;
+    --color-royal-blue-light: #1b3a6b;
+    --color-royal-gold: #c9a227;
+    --color-royal-gold-light: #e6c75b;
+    --color-royal-cream: #faf7f0;
+    --color-royal-ink: #1a1a1a;
+}
